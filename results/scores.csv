@@ -1,0 +1,10 @@
+tool,version,quality,controllability,consistency,speed,price_monthly_usd,composite
+Sora,1.0,5,2,2,3,200,3.0
+Runway,Gen-4,4,4,3,4,95,3.75
+Seedance 2,2.0,4,3,3,5,varies,3.75
+Higgsfield,2024,4,4,4,3,subscription,3.75
+Kling,3.0,4,3,3,3,30,3.25
+Pika,2.1,3,3,2,5,28,3.25
+Meta Video Gen,research,3,2,2,3,limited,2.5
+Adobe Firefly Video,1.0,4,4,4,3,included_cc,3.75
+Gemini (Veo 2),2.0,3,3,3,4,included,3.25

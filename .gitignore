@@ -1,0 +1,10 @@
+.DS_Store
+*.mp4
+*.mov
+*.png
+*.jpg
+*.jpeg
+!assets/*.png
+!assets/*.jpg
+.env
+__pycache__/
