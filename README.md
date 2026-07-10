@@ -132,6 +132,21 @@ What I found: most tools are impressive demos. Very few survive contact with a r
 
 **Verdict:** Good for ideation and fast social content. Not for production-grade architectural visualization.
 
+### 🟢 ImagineClip
+**Best for:** Avatar clips, stylized scenes, and social-ready videos
+
+| | |
+|---|---|
+| **Quality** | ⭐⭐⭐ |
+| **Controllability** | ⭐⭐⭐ |
+| **Consistency** | ⭐⭐⭐ |
+| **Speed** | ⭐⭐⭐⭐ |
+| **Price** | Freemium |
+
+**What works:** ImagineClip is useful when you need quick avatar-style or social-format video concepts from prompts, images, and effects without a heavy production workflow.
+
+**Verdict:** Worth testing for short-form social clips and lightweight creative exploration.
+
 ---
 
 ### 🔵 Meta Video Gen
